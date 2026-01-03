@@ -1,0 +1,19 @@
+num_str = input("Enter a number: ")
+num_int = int(num_str)
+print("The square is:", num_int ** 2)
+
+decimal_number = float(input("Enter a decimal number: "))
+integer_number = int(decimal_number)
+print("Decimal number:", decimal_number)
+print("Integer number:", integer_number)
+
+number = int(input("Enter a number: "))
+print("You entered number: " + str(number))
+
+numbers = input("Enter two numbers separated by space: ")
+num1, num2 = numbers.split()
+
+num1 = int(num1)
+num2 = int(num2)
+
+print("Sum:", num1 + num2)
